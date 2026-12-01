@@ -74,7 +74,7 @@ export default function Navbar() {
 
         <div className="hidden lg:flex items-center gap-4">
           <details className="relative">
-            <summary className="cursor-pointer list-none text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] whitespace-nowrap">Ingresar ▾</summary>
+            <summary className="cursor-pointer list-none text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] whitespace-nowrap">Ingresos a sistema ▾</summary>
             <div className="absolute right-0 top-full mt-3 w-56 rounded-xl border border-[var(--color-mist-dark)] bg-white p-2 shadow-lg">
               <a href="https://camlogistic.vercel.app/" className="block rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--color-blue-deep)] hover:bg-slate-100">Acceso transportistas</a>
               <a href="https://camlogistic.vercel.app/" className="block rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--color-blue-deep)] hover:bg-slate-100">Acceso equipo CAM</a>
@@ -127,6 +127,7 @@ export default function Navbar() {
             ))}
           </div>
           <div className="mt-4 flex flex-col gap-3">
+            <p className="text-sm font-semibold text-[var(--color-blue-deep)]">Ingresos a sistema</p>
             <a href="https://camlogistic.vercel.app/" onClick={() => setOpen(false)} className="rounded-lg border border-[var(--color-mist-dark)] px-4 py-3 text-sm font-semibold text-[var(--color-blue-deep)]">Acceso transportistas</a>
             <a href="https://camlogistic.vercel.app/" onClick={() => setOpen(false)} className="rounded-lg border border-[var(--color-mist-dark)] px-4 py-3 text-sm font-semibold text-[var(--color-blue-deep)]">Acceso equipo CAM</a>
           </div>
