@@ -33,7 +33,7 @@ export default function ContactoPage() {
                   Contacto comercial
                 </div>
                 <p className="mt-1 font-semibold text-[var(--color-blue-deep)]">
-                  Ricardo Cotapos — Product Manager
+                  Aurelio Alday — Gerente General
                 </p>
               </div>
               <div>
