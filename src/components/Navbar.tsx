@@ -73,12 +73,13 @@ export default function Navbar() {
         </div>
 
         <div className="hidden lg:flex items-center gap-4">
-          <a href="https://camlogistic.vercel.app/" className="text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] transition-colors">
-            Acceso transportistas
-          </a>
-          <a href="https://camlogistic.vercel.app/" className="text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] transition-colors">
-            Acceso equipo CAM
-          </a>
+          <details className="relative">
+            <summary className="cursor-pointer list-none text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] whitespace-nowrap">Ingresar ▾</summary>
+            <div className="absolute right-0 top-full mt-3 w-56 rounded-xl border border-[var(--color-mist-dark)] bg-white p-2 shadow-lg">
+              <a href="https://camlogistic.vercel.app/" className="block rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--color-blue-deep)] hover:bg-slate-100">Acceso transportistas</a>
+              <a href="https://camlogistic.vercel.app/" className="block rounded-lg px-3 py-2.5 text-sm font-medium text-[var(--color-blue-deep)] hover:bg-slate-100">Acceso equipo CAM</a>
+            </div>
+          </details>
           <Link
             href="/contacto"
             className="inline-flex items-center rounded-full bg-[var(--color-gold)] text-[var(--color-blue-deep)] text-sm font-bold px-5 py-2.5 hover:bg-[var(--color-gold-soft)] transition-colors"
