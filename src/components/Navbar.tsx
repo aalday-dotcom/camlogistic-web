@@ -47,7 +47,7 @@ export default function Navbar() {
           />
         </Link>
 
-        <div className="hidden lg:flex items-center gap-9">
+        <div className="hidden lg:flex items-center gap-4 xl:gap-7">
           {LINKS.map((link) => {
             const active =
               link.href === "/"
@@ -72,7 +72,13 @@ export default function Navbar() {
           })}
         </div>
 
-        <div className="hidden lg:block">
+        <div className="hidden lg:flex items-center gap-4">
+          <a href="https://camlogistic.vercel.app/" className="text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] transition-colors">
+            Acceso transportistas
+          </a>
+          <a href="https://camlogistic.vercel.app/" className="text-sm font-semibold text-[var(--color-blue-deep)] hover:text-[var(--color-blue)] transition-colors">
+            Acceso equipo CAM
+          </a>
           <Link
             href="/contacto"
             className="inline-flex items-center rounded-full bg-[var(--color-gold)] text-[var(--color-blue-deep)] text-sm font-bold px-5 py-2.5 hover:bg-[var(--color-gold-soft)] transition-colors"
@@ -118,6 +124,10 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+          </div>
+          <div className="mt-4 flex flex-col gap-3">
+            <a href="https://camlogistic.vercel.app/" onClick={() => setOpen(false)} className="rounded-lg border border-[var(--color-mist-dark)] px-4 py-3 text-sm font-semibold text-[var(--color-blue-deep)]">Acceso transportistas</a>
+            <a href="https://camlogistic.vercel.app/" onClick={() => setOpen(false)} className="rounded-lg border border-[var(--color-mist-dark)] px-4 py-3 text-sm font-semibold text-[var(--color-blue-deep)]">Acceso equipo CAM</a>
           </div>
           <Link
             href="/contacto"
